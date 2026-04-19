@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="holiday-manager-dashboard/holiday-manager-dashboard.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Callum\\source\\repos\\holiday-manager-dashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E997B41C-9B14-84EF-91F1-E4AB59299C02}|holiday-manager-dashboard\\holiday-manager-dashboard.esproj|c:\\users\\callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{E997B41C-9B14-84EF-91F1-E4AB59299C02}|holiday-manager-dashboard\\holiday-manager-dashboard.esproj|solutionrelative:holiday-manager-dashboard\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E997B41C-9B14-84EF-91F1-E4AB59299C02}|holiday-manager-dashboard\\holiday-manager-dashboard.esproj|c:\\users\\callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\src\\app\\app.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E997B41C-9B14-84EF-91F1-E4AB59299C02}|holiday-manager-dashboard\\holiday-manager-dashboard.esproj|solutionrelative:holiday-manager-dashboard\\src\\app\\app.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E997B41C-9B14-84EF-91F1-E4AB59299C02}|holiday-manager-dashboard\\holiday-manager-dashboard.esproj|c:\\users\\callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\src\\app\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E997B41C-9B14-84EF-91F1-E4AB59299C02}|holiday-manager-dashboard\\holiday-manager-dashboard.esproj|solutionrelative:holiday-manager-dashboard\\src\\app\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\.gitignore",
+              "RelativeDocumentMoniker": "holiday-manager-dashboard\\.gitignore",
+              "ToolTip": "C:\\Users\\Callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\.gitignore",
+              "RelativeToolTip": "holiday-manager-dashboard\\.gitignore",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-19T11:28:54.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "app.ts",
+              "DocumentMoniker": "C:\\Users\\Callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\src\\app\\app.ts",
+              "RelativeDocumentMoniker": "holiday-manager-dashboard\\src\\app\\app.ts",
+              "ToolTip": "C:\\Users\\Callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\src\\app\\app.ts",
+              "RelativeToolTip": "holiday-manager-dashboard\\src\\app\\app.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-04-19T11:10:10.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "app.html",
+              "DocumentMoniker": "C:\\Users\\Callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\src\\app\\app.html",
+              "RelativeDocumentMoniker": "holiday-manager-dashboard\\src\\app\\app.html",
+              "ToolTip": "C:\\Users\\Callum\\source\\repos\\holiday-manager-dashboard\\holiday-manager-dashboard\\src\\app\\app.html",
+              "RelativeToolTip": "holiday-manager-dashboard\\src\\app\\app.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-19T11:09:45.134Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
