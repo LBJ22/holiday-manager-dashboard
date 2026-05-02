@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { Holiday } from '../interfaces/Holiday';
 import { HolidayCard } from './holiday-card/holiday-card';
+import { HolidayService } from '../services/holiday-service';
 
 @Component({
   selector: 'app-home-page',
@@ -12,15 +13,14 @@ import { HolidayCard } from './holiday-card/holiday-card';
   ]
 })
 
-export class HomePage {
-  constructor() { }
+export class HomePage implements OnInit {
+  constructor(private holidayService: HolidayService) { }
 
-  holidaysList: Holiday[] = [
-    {
-      title: "Malaga"
-    },
-    {
-      title: "Cleethorpes"
-    }
-  ];
+  holidaysList: Holiday[] = [];
+
+  ngOnInit(): void {
+    this.holidayService.getHolidays().subscribe(holidays => {
+      this.holidaysList = holidays;
+    });
+  }
 }
